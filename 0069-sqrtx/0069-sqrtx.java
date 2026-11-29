@@ -6,7 +6,7 @@ class Solution{
         while(low<=high){
             int mid=low+(high-low)/2;
             if(mid==x/mid) return mid;
-            if(mid>=x/mid){
+            if(mid>x/mid){
                 high=mid-1;
             }
             else{

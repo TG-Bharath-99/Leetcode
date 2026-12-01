@@ -12,6 +12,7 @@
 | [0070-climbing-stairs](https://github.com/TG-Bharath-99/Leetcode/tree/master/0070-climbing-stairs) |
 | [0189-rotate-array](https://github.com/TG-Bharath-99/Leetcode/tree/master/0189-rotate-array) |
 | [0263-ugly-number](https://github.com/TG-Bharath-99/Leetcode/tree/master/0263-ugly-number) |
+| [0279-perfect-squares](https://github.com/TG-Bharath-99/Leetcode/tree/master/0279-perfect-squares) |
 | [0343-integer-break](https://github.com/TG-Bharath-99/Leetcode/tree/master/0343-integer-break) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/TG-Bharath-99/Leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/TG-Bharath-99/Leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -263,6 +264,7 @@
 | [0207-course-schedule](https://github.com/TG-Bharath-99/Leetcode/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/TG-Bharath-99/Leetcode/tree/master/0210-course-schedule-ii) |
 | [0226-invert-binary-tree](https://github.com/TG-Bharath-99/Leetcode/tree/master/0226-invert-binary-tree) |
+| [0279-perfect-squares](https://github.com/TG-Bharath-99/Leetcode/tree/master/0279-perfect-squares) |
 | [0301-remove-invalid-parentheses](https://github.com/TG-Bharath-99/Leetcode/tree/master/0301-remove-invalid-parentheses) |
 | [0404-sum-of-left-leaves](https://github.com/TG-Bharath-99/Leetcode/tree/master/0404-sum-of-left-leaves) |
 | [0463-island-perimeter](https://github.com/TG-Bharath-99/Leetcode/tree/master/0463-island-perimeter) |
@@ -519,6 +521,7 @@
 | [0124-binary-tree-maximum-path-sum](https://github.com/TG-Bharath-99/Leetcode/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0198-house-robber](https://github.com/TG-Bharath-99/Leetcode/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/TG-Bharath-99/Leetcode/tree/master/0213-house-robber-ii) |
+| [0279-perfect-squares](https://github.com/TG-Bharath-99/Leetcode/tree/master/0279-perfect-squares) |
 | [0338-counting-bits](https://github.com/TG-Bharath-99/Leetcode/tree/master/0338-counting-bits) |
 | [0343-integer-break](https://github.com/TG-Bharath-99/Leetcode/tree/master/0343-integer-break) |
 | [0416-partition-equal-subset-sum](https://github.com/TG-Bharath-99/Leetcode/tree/master/0416-partition-equal-subset-sum) |
@@ -891,6 +894,7 @@
 ## Knapsack Problem
 |  |
 | ------- |
+| [0279-perfect-squares](https://github.com/TG-Bharath-99/Leetcode/tree/master/0279-perfect-squares) |
 | [0416-partition-equal-subset-sum](https://github.com/TG-Bharath-99/Leetcode/tree/master/0416-partition-equal-subset-sum) |
 | [0494-target-sum](https://github.com/TG-Bharath-99/Leetcode/tree/master/0494-target-sum) |
 ## 0-1 Knapsack
@@ -922,4 +926,8 @@
 |  |
 | ------- |
 | [1143-longest-common-subsequence](https://github.com/TG-Bharath-99/Leetcode/tree/master/1143-longest-common-subsequence) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0279-perfect-squares](https://github.com/TG-Bharath-99/Leetcode/tree/master/0279-perfect-squares) |
 <!---LeetCode Topics End-->

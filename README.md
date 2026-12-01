@@ -12,6 +12,7 @@
 | [0070-climbing-stairs](https://github.com/TG-Bharath-99/Leetcode/tree/master/0070-climbing-stairs) |
 | [0189-rotate-array](https://github.com/TG-Bharath-99/Leetcode/tree/master/0189-rotate-array) |
 | [0263-ugly-number](https://github.com/TG-Bharath-99/Leetcode/tree/master/0263-ugly-number) |
+| [0343-integer-break](https://github.com/TG-Bharath-99/Leetcode/tree/master/0343-integer-break) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/TG-Bharath-99/Leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/TG-Bharath-99/Leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0507-perfect-number](https://github.com/TG-Bharath-99/Leetcode/tree/master/0507-perfect-number) |
@@ -519,6 +520,7 @@
 | [0198-house-robber](https://github.com/TG-Bharath-99/Leetcode/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/TG-Bharath-99/Leetcode/tree/master/0213-house-robber-ii) |
 | [0338-counting-bits](https://github.com/TG-Bharath-99/Leetcode/tree/master/0338-counting-bits) |
+| [0343-integer-break](https://github.com/TG-Bharath-99/Leetcode/tree/master/0343-integer-break) |
 | [0416-partition-equal-subset-sum](https://github.com/TG-Bharath-99/Leetcode/tree/master/0416-partition-equal-subset-sum) |
 | [0494-target-sum](https://github.com/TG-Bharath-99/Leetcode/tree/master/0494-target-sum) |
 | [0509-fibonacci-number](https://github.com/TG-Bharath-99/Leetcode/tree/master/0509-fibonacci-number) |

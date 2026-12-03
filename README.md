@@ -88,6 +88,7 @@
 | [0067-add-binary](https://github.com/TG-Bharath-99/Leetcode/tree/master/0067-add-binary) |
 | [0287-find-the-duplicate-number](https://github.com/TG-Bharath-99/Leetcode/tree/master/0287-find-the-duplicate-number) |
 | [0338-counting-bits](https://github.com/TG-Bharath-99/Leetcode/tree/master/0338-counting-bits) |
+| [0461-hamming-distance](https://github.com/TG-Bharath-99/Leetcode/tree/master/0461-hamming-distance) |
 | [0672-bulb-switcher-ii](https://github.com/TG-Bharath-99/Leetcode/tree/master/0672-bulb-switcher-ii) |
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/TG-Bharath-99/Leetcode/tree/master/3702-longest-subsequence-with-non-zero-bitwise-xor) |
 ## Database

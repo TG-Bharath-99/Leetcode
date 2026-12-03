@@ -86,6 +86,7 @@
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/TG-Bharath-99/Leetcode/tree/master/0067-add-binary) |
+| [0190-reverse-bits](https://github.com/TG-Bharath-99/Leetcode/tree/master/0190-reverse-bits) |
 | [0287-find-the-duplicate-number](https://github.com/TG-Bharath-99/Leetcode/tree/master/0287-find-the-duplicate-number) |
 | [0338-counting-bits](https://github.com/TG-Bharath-99/Leetcode/tree/master/0338-counting-bits) |
 | [0461-hamming-distance](https://github.com/TG-Bharath-99/Leetcode/tree/master/0461-hamming-distance) |
@@ -815,6 +816,7 @@
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/TG-Bharath-99/Leetcode/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0148-sort-list](https://github.com/TG-Bharath-99/Leetcode/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/TG-Bharath-99/Leetcode/tree/master/0169-majority-element) |
+| [0190-reverse-bits](https://github.com/TG-Bharath-99/Leetcode/tree/master/0190-reverse-bits) |
 ## String Matching
 |  |
 | ------- |

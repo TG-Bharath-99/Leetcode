@@ -4,7 +4,7 @@ class Solution{
         for(int right=0;right<nums.length;right++){
             if(nums[right]!=nums[left]){
                 left++;
-                nums[left]=nums[right]+nums[left]-(nums[right]=nums[left]);
+                nums[left]=nums[right];
             }
         }
         return left+1;

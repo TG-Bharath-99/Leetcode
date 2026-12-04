@@ -73,6 +73,7 @@
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/TG-Bharath-99/Leetcode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2409-count-days-spent-together](https://github.com/TG-Bharath-99/Leetcode/tree/master/2409-count-days-spent-together) |
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/TG-Bharath-99/Leetcode/tree/master/2904-shortest-and-lexicographically-smallest-beautiful-string) |
+| [3884-first-matching-character-from-both-ends](https://github.com/TG-Bharath-99/Leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Simulation
 |  |
 | ------- |
@@ -613,6 +614,7 @@
 | [0905-sort-array-by-parity](https://github.com/TG-Bharath-99/Leetcode/tree/master/0905-sort-array-by-parity) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/TG-Bharath-99/Leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/TG-Bharath-99/Leetcode/tree/master/2161-partition-array-according-to-given-pivot) |
+| [3884-first-matching-character-from-both-ends](https://github.com/TG-Bharath-99/Leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Monotonic Stack
 |  |
 | ------- |

@@ -88,6 +88,7 @@
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/TG-Bharath-99/Leetcode/tree/master/0067-add-binary) |
+| [0136-single-number](https://github.com/TG-Bharath-99/Leetcode/tree/master/0136-single-number) |
 | [0190-reverse-bits](https://github.com/TG-Bharath-99/Leetcode/tree/master/0190-reverse-bits) |
 | [0268-missing-number](https://github.com/TG-Bharath-99/Leetcode/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/TG-Bharath-99/Leetcode/tree/master/0287-find-the-duplicate-number) |
@@ -347,6 +348,7 @@
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/TG-Bharath-99/Leetcode/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/TG-Bharath-99/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0130-surrounded-regions](https://github.com/TG-Bharath-99/Leetcode/tree/master/0130-surrounded-regions) |
+| [0136-single-number](https://github.com/TG-Bharath-99/Leetcode/tree/master/0136-single-number) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/TG-Bharath-99/Leetcode/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/TG-Bharath-99/Leetcode/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/TG-Bharath-99/Leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |

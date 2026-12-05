@@ -74,6 +74,7 @@
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/TG-Bharath-99/Leetcode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2409-count-days-spent-together](https://github.com/TG-Bharath-99/Leetcode/tree/master/2409-count-days-spent-together) |
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/TG-Bharath-99/Leetcode/tree/master/2904-shortest-and-lexicographically-smallest-beautiful-string) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/TG-Bharath-99/Leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/TG-Bharath-99/Leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Simulation
 |  |
@@ -84,6 +85,7 @@
 | [1929-concatenation-of-array](https://github.com/TG-Bharath-99/Leetcode/tree/master/1929-concatenation-of-array) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/TG-Bharath-99/Leetcode/tree/master/2161-partition-array-according-to-given-pivot) |
 | [3360-stone-removal-game](https://github.com/TG-Bharath-99/Leetcode/tree/master/3360-stone-removal-game) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/TG-Bharath-99/Leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -328,6 +330,7 @@
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/TG-Bharath-99/Leetcode/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/TG-Bharath-99/Leetcode/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/TG-Bharath-99/Leetcode/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/TG-Bharath-99/Leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Array
 |  |
 | ------- |

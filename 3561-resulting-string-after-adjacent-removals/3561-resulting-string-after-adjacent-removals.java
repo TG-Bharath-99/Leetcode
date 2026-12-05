@@ -1,21 +1,15 @@
 class Solution{
-    public String resultingString(String str){
-        Stack<Character>s=new Stack<>();
-        for(char ch : str.toCharArray()){
-            if(s.isEmpty()){
-                s.push(ch);
-            }
-            else if(Math.abs(s.peek()-ch)==1 || Math.abs(s.peek()-ch)==25){
-                s.pop();
+    public String resultingString(String s){
+        char []arr=new char[s.length()];
+        int top=-1;
+        for(char ch : s.toCharArray()){
+            if(top>=0 && (Math.abs(arr[top]-ch)==1 || Math.abs(arr[top]-ch)==25)){
+                top--;
             }
             else{
-                s.push(ch);
+                arr[++top]=ch;
             }
         }
-        StringBuilder sb=new StringBuilder();
-        for(char ch : s){
-            sb.append(ch);
-        }
-        return sb.toString();
+        return new String(arr,0,top+1);
     }
 }

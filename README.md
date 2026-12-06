@@ -335,6 +335,7 @@
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/TG-Bharath-99/Leetcode/tree/master/0001-two-sum) |
 | [0011-container-with-most-water](https://github.com/TG-Bharath-99/Leetcode/tree/master/0011-container-with-most-water) |
 | [0014-longest-common-prefix](https://github.com/TG-Bharath-99/Leetcode/tree/master/0014-longest-common-prefix) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/TG-Bharath-99/Leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
@@ -443,6 +444,7 @@
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/TG-Bharath-99/Leetcode/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/TG-Bharath-99/Leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0037-sudoku-solver](https://github.com/TG-Bharath-99/Leetcode/tree/master/0037-sudoku-solver) |
 | [0073-set-matrix-zeroes](https://github.com/TG-Bharath-99/Leetcode/tree/master/0073-set-matrix-zeroes) |

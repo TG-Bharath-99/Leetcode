@@ -1,18 +1,18 @@
 class Solution{
-    int fun(int []coins,int []dp,int n){
-        if(n==0) return 0;
-        if(n<0) return 1_000_000_000;
-        if(dp[n]!=-1) return dp[n];
-        int ans=1_000_000_000;
-        for(int i=0;i<coins.length;i++){
-            ans=Math.min(ans,1+fun(coins,dp,n-coins[i]));
+    int fun(int []dp,int []coins,int amount){
+        if(amount<0) return Integer.MAX_VALUE/2;
+        if(amount==0) return 0;
+        if(dp[amount]!=-1) return dp[amount];
+        int ans=Integer.MAX_VALUE/2;
+        for(int i=coins.length-1;i>=0;i--){
+            ans=Math.min(ans,1+fun(dp,coins,amount-coins[i]));
         }
-        return dp[n]=ans;
+        return dp[amount]=ans;
     }
     public int coinChange(int[] coins, int amount){
         int []dp=new int[amount+1];
         Arrays.fill(dp,-1);
-        int x=fun(coins,dp,amount);
-        return (x==1_000_000_000)?-1:x;
+        int x=fun(dp,coins,amount);
+        return (x==Integer.MAX_VALUE/2)?-1:x;
     }
 }

@@ -1,17 +1,16 @@
 class Solution{
-    int fun(int [][]dp,int curr,int target){
-        if(target==0) return 1;
-        if(target<0 || curr<=0) return 0;
-        if(dp[curr][target]!=-1) return dp[curr][target];
-        int take=curr*fun(dp,curr,target-curr);
-        int not_take=fun(dp,curr-1,target);
-        return dp[curr][target]=Math.max(take,not_take);
+    int fun(int []dp,int n){
+        if(n<=2) return dp[n]=1;
+        if(dp[n]!=-1) return dp[n];
+        int ans=-1;
+        for(int i=n-1;i>0;i--){
+            ans=Math.max(ans,Math.max(i*(n-i),i*fun(dp,n-i)));
+        }
+        return dp[n]=ans;
     }
     public int integerBreak(int n){
-        int [][]dp=new int[n+1][n+1];
-        for(int []row : dp){
-            Arrays.fill(row,-1);
-        }
-        return fun(dp,n-1,n);
+        int []dp=new int[n+1];
+        Arrays.fill(dp,-1);
+        return fun(dp,n);
     }
 }

@@ -25,13 +25,16 @@
  */
 class Solution{
     public boolean isSubPath(ListNode head, TreeNode root){
-        if(root==null) return false;
-        return match(head,root) || isSubPath(head,root.left) || isSubPath(head,root.right);
+        if(head==null || root==null) return false;
+        if(head.val==root.val && DFS(head,root)) return true;
+        return isSubPath(head,root.left) || isSubPath(head,root.right);
     }
-    boolean match(ListNode head,TreeNode root){
+    boolean DFS(ListNode head,TreeNode root){
         if(head==null) return true;
         if(root==null) return false;
-        if(root.val!=head.val) return false;
-        return match(head.next,root.left) || match(head.next,root.right);
+        if(head.val==root.val){
+            return DFS(head.next,root.left) || DFS(head.next,root.right);
+        }
+        return false;
     }
 }

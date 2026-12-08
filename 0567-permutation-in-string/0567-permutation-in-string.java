@@ -1,19 +1,21 @@
 class Solution{
     public boolean checkInclusion(String s1, String s2){
-        int []count1=new int[26];
-        int []count2=new int[26];
+        int []f1=new int[26];
+        int []f2=new int[26];
         for(char ch : s1.toCharArray()){
-            count1[ch-'a']++;
+            f1[ch-'a']++;
         }
+        int left=0;
         int k=s1.length();
-        for(int i=0;i<s2.length();i++){
-            count2[s2.charAt(i)-'a']++;
-            if(i>=k){
-                count2[s2.charAt(i-k)-'a']--;
+        for(int right=0;right<s2.length();right++){
+            char r_ch=s2.charAt(right);
+            while(right-left+1>k){
+                char l_ch=s2.charAt(left);
+                f2[l_ch-'a']--;
+                left++;
             }
-            if(Arrays.equals(count1,count2)){
-                return true;
-            }
+            f2[r_ch-'a']++;
+            if(Arrays.equals(f1,f2)) return true;
         }
         return false;
     }

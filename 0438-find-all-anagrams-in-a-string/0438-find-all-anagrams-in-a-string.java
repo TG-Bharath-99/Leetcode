@@ -1,22 +1,21 @@
 class Solution{
     public List<Integer> findAnagrams(String s, String p){
-        if(p.length()>s.length()) return new ArrayList<>();
         List<Integer>ans=new ArrayList<>();
-        int []need=new int[26];
+        int []f1=new int[26];
         for(char ch : p.toCharArray()){
-            need[ch-'a']++;
+            f1[ch-'a']++;
         }
-        int []window=new int[26];
+        int []f2=new int[26];
         int left=0;
-        for(int right=0;right<s.length();right++){
-            char ch=s.charAt(right);
-            window[ch-'a']++;
-            if(right>=p.length()){
-                window[s.charAt(left)-'a']--;
+        int k=p.length();
+        for(int i=0;i<s.length();i++){
+            if(i>=k){
+                f2[s.charAt(left)-'a']--;
                 left++;
             }
-            if(Arrays.equals(window,need)){
-                ans.add(right-p.length()+1);
+            f2[s.charAt(i)-'a']++;
+            if(Arrays.equals(f1,f2)){
+                ans.add(i-k+1);
             }
         }
         return ans;

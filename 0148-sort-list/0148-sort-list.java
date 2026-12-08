@@ -9,34 +9,18 @@
  * }
  */
 class Solution{
-    public ListNode sortList(ListNode head){
-        int low=0;
-        int high=0;
-        ListNode temp=head;
-        while(temp!=null){
-            high++;
-            temp=temp.next;
+    ListNode Middle(ListNode head){
+        ListNode slow=head;
+        ListNode fast=head;
+        while(fast!=null && fast.next!=null && fast.next.next!=null){
+            slow=slow.next;
+            fast=fast.next.next;
         }
-        high--;
-        return mergesort(head,low,high);
+        return slow;
     }
-    ListNode mergesort(ListNode head,int low,int high){
-        if(low>=high) return head;
-        ListNode temp=head;
-        ListNode left=temp;
-        int mid=low+(high-low)/2;
-        for(int i=0;i<mid-low;i++){
-            temp=temp.next;
-        }
-        ListNode right=temp.next;
-        temp.next=null;
-        ListNode n1=mergesort(left,low,mid);
-        ListNode n2=mergesort(right,mid+1,high);
-        return merge(n1,n2);
-    }
-    ListNode merge(ListNode l1,ListNode l2){
-        ListNode dummy=new ListNode(3162);
-        ListNode ans=dummy;
+    ListNode sort(ListNode l1,ListNode l2){
+        ListNode ans=new ListNode(3162);
+        ListNode dummy=ans;
         while(l1!=null && l2!=null){
             if(l1.val<l2.val){
                 ans.next=l1;
@@ -50,8 +34,8 @@ class Solution{
         }
         while(l1!=null){
             ans.next=l1;
-            ans=ans.next;
             l1=l1.next;
+            ans=ans.next;
         }
         while(l2!=null){
             ans.next=l2;
@@ -59,5 +43,15 @@ class Solution{
             ans=ans.next;
         }
         return dummy.next;
+    }
+    public ListNode sortList(ListNode head){
+        if(head==null || head.next==null) return head;
+        ListNode low=head;
+        ListNode mid=Middle(low);
+        ListNode high=mid.next;
+        mid.next=null;
+        ListNode left=sortList(low);
+        ListNode right=sortList(high);
+        return sort(left,right);
     }
 }

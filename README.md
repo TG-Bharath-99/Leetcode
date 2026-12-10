@@ -348,6 +348,7 @@
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/TG-Bharath-99/Leetcode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/TG-Bharath-99/Leetcode/tree/master/0035-search-insert-position) |
 | [0037-sudoku-solver](https://github.com/TG-Bharath-99/Leetcode/tree/master/0037-sudoku-solver) |
+| [0046-permutations](https://github.com/TG-Bharath-99/Leetcode/tree/master/0046-permutations) |
 | [0063-unique-paths-ii](https://github.com/TG-Bharath-99/Leetcode/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/TG-Bharath-99/Leetcode/tree/master/0064-minimum-path-sum) |
 | [0073-set-matrix-zeroes](https://github.com/TG-Bharath-99/Leetcode/tree/master/0073-set-matrix-zeroes) |
@@ -753,6 +754,7 @@
 | ------- |
 | [0022-generate-parentheses](https://github.com/TG-Bharath-99/Leetcode/tree/master/0022-generate-parentheses) |
 | [0037-sudoku-solver](https://github.com/TG-Bharath-99/Leetcode/tree/master/0037-sudoku-solver) |
+| [0046-permutations](https://github.com/TG-Bharath-99/Leetcode/tree/master/0046-permutations) |
 | [0078-subsets](https://github.com/TG-Bharath-99/Leetcode/tree/master/0078-subsets) |
 | [0113-path-sum-ii](https://github.com/TG-Bharath-99/Leetcode/tree/master/0113-path-sum-ii) |
 | [0126-word-ladder-ii](https://github.com/TG-Bharath-99/Leetcode/tree/master/0126-word-ladder-ii) |

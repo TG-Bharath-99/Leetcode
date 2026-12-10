@@ -93,6 +93,7 @@
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/TG-Bharath-99/Leetcode/tree/master/0067-add-binary) |
+| [0078-subsets](https://github.com/TG-Bharath-99/Leetcode/tree/master/0078-subsets) |
 | [0136-single-number](https://github.com/TG-Bharath-99/Leetcode/tree/master/0136-single-number) |
 | [0190-reverse-bits](https://github.com/TG-Bharath-99/Leetcode/tree/master/0190-reverse-bits) |
 | [0268-missing-number](https://github.com/TG-Bharath-99/Leetcode/tree/master/0268-missing-number) |
@@ -351,6 +352,7 @@
 | [0064-minimum-path-sum](https://github.com/TG-Bharath-99/Leetcode/tree/master/0064-minimum-path-sum) |
 | [0073-set-matrix-zeroes](https://github.com/TG-Bharath-99/Leetcode/tree/master/0073-set-matrix-zeroes) |
 | [0075-sort-colors](https://github.com/TG-Bharath-99/Leetcode/tree/master/0075-sort-colors) |
+| [0078-subsets](https://github.com/TG-Bharath-99/Leetcode/tree/master/0078-subsets) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/TG-Bharath-99/Leetcode/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0088-merge-sorted-array](https://github.com/TG-Bharath-99/Leetcode/tree/master/0088-merge-sorted-array) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/TG-Bharath-99/Leetcode/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
@@ -751,6 +753,7 @@
 | ------- |
 | [0022-generate-parentheses](https://github.com/TG-Bharath-99/Leetcode/tree/master/0022-generate-parentheses) |
 | [0037-sudoku-solver](https://github.com/TG-Bharath-99/Leetcode/tree/master/0037-sudoku-solver) |
+| [0078-subsets](https://github.com/TG-Bharath-99/Leetcode/tree/master/0078-subsets) |
 | [0113-path-sum-ii](https://github.com/TG-Bharath-99/Leetcode/tree/master/0113-path-sum-ii) |
 | [0126-word-ladder-ii](https://github.com/TG-Bharath-99/Leetcode/tree/master/0126-word-ladder-ii) |
 | [0301-remove-invalid-parentheses](https://github.com/TG-Bharath-99/Leetcode/tree/master/0301-remove-invalid-parentheses) |

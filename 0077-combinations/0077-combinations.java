@@ -7,7 +7,7 @@ class Solution{
         for(int i=idx;i<=n;i++){
             temp.add(i);
             fun(temp,n,k,i+1);
-            temp.remove(Integer.valueOf(i));
+            temp.remove(temp.size()-1);
         }
     }
     List<List<Integer>>ans=new ArrayList<>();

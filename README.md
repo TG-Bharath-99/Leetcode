@@ -22,6 +22,7 @@
 | [0509-fibonacci-number](https://github.com/TG-Bharath-99/Leetcode/tree/master/0509-fibonacci-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/TG-Bharath-99/Leetcode/tree/master/0628-maximum-product-of-three-numbers) |
 | [0672-bulb-switcher-ii](https://github.com/TG-Bharath-99/Leetcode/tree/master/0672-bulb-switcher-ii) |
+| [0957-prison-cells-after-n-days](https://github.com/TG-Bharath-99/Leetcode/tree/master/0957-prison-cells-after-n-days) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/TG-Bharath-99/Leetcode/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 | [1344-angle-between-hands-of-a-clock](https://github.com/TG-Bharath-99/Leetcode/tree/master/1344-angle-between-hands-of-a-clock) |
 | [1927-sum-game](https://github.com/TG-Bharath-99/Leetcode/tree/master/1927-sum-game) |
@@ -102,6 +103,7 @@
 | [0338-counting-bits](https://github.com/TG-Bharath-99/Leetcode/tree/master/0338-counting-bits) |
 | [0461-hamming-distance](https://github.com/TG-Bharath-99/Leetcode/tree/master/0461-hamming-distance) |
 | [0672-bulb-switcher-ii](https://github.com/TG-Bharath-99/Leetcode/tree/master/0672-bulb-switcher-ii) |
+| [0957-prison-cells-after-n-days](https://github.com/TG-Bharath-99/Leetcode/tree/master/0957-prison-cells-after-n-days) |
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/TG-Bharath-99/Leetcode/tree/master/3702-longest-subsequence-with-non-zero-bitwise-xor) |
 ## Database
 |  |
@@ -417,6 +419,7 @@
 | [0904-fruit-into-baskets](https://github.com/TG-Bharath-99/Leetcode/tree/master/0904-fruit-into-baskets) |
 | [0905-sort-array-by-parity](https://github.com/TG-Bharath-99/Leetcode/tree/master/0905-sort-array-by-parity) |
 | [0931-minimum-falling-path-sum](https://github.com/TG-Bharath-99/Leetcode/tree/master/0931-minimum-falling-path-sum) |
+| [0957-prison-cells-after-n-days](https://github.com/TG-Bharath-99/Leetcode/tree/master/0957-prison-cells-after-n-days) |
 | [0992-subarrays-with-k-different-integers](https://github.com/TG-Bharath-99/Leetcode/tree/master/0992-subarrays-with-k-different-integers) |
 | [0994-rotting-oranges](https://github.com/TG-Bharath-99/Leetcode/tree/master/0994-rotting-oranges) |
 | [0997-find-the-town-judge](https://github.com/TG-Bharath-99/Leetcode/tree/master/0997-find-the-town-judge) |
@@ -494,6 +497,7 @@
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/TG-Bharath-99/Leetcode/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [0873-length-of-longest-fibonacci-subsequence](https://github.com/TG-Bharath-99/Leetcode/tree/master/0873-length-of-longest-fibonacci-subsequence) |
 | [0904-fruit-into-baskets](https://github.com/TG-Bharath-99/Leetcode/tree/master/0904-fruit-into-baskets) |
+| [0957-prison-cells-after-n-days](https://github.com/TG-Bharath-99/Leetcode/tree/master/0957-prison-cells-after-n-days) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/TG-Bharath-99/Leetcode/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [0992-subarrays-with-k-different-integers](https://github.com/TG-Bharath-99/Leetcode/tree/master/0992-subarrays-with-k-different-integers) |
 | [0997-find-the-town-judge](https://github.com/TG-Bharath-99/Leetcode/tree/master/0997-find-the-town-judge) |
@@ -1012,6 +1016,7 @@
 |  |
 | ------- |
 | [0287-find-the-duplicate-number](https://github.com/TG-Bharath-99/Leetcode/tree/master/0287-find-the-duplicate-number) |
+| [0957-prison-cells-after-n-days](https://github.com/TG-Bharath-99/Leetcode/tree/master/0957-prison-cells-after-n-days) |
 ## Longest Common Subsequence
 |  |
 | ------- |

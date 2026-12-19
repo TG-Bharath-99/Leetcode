@@ -7,35 +7,43 @@
  *     TreeNode(int x) { val = x; }
  * }
  */
-public class Codec{
-    
+public class Codec {
+
     // Encodes a tree to a single string.
-    public String serialize(TreeNode root){
-        return helper1(root);
-    }
-    String helper1(TreeNode root){
+    void sDFS(TreeNode root,StringBuilder sb){
         if(root==null){
-            return "n,";
+            sb.append("n").append(",");
+            return;
         }
-        String l=helper1(root.left);
-        String r=helper1(root.right);
-        return String.valueOf(root.val)+","+l+r;
+        sb.append(root.val).append(",");
+        sDFS(root.left,sb);
+        sDFS(root.right,sb);
     }
-    int i=0;
+    public String serialize(TreeNode root) {
+        StringBuilder sb=new StringBuilder();
+        sDFS(root,sb);
+        return sb.toString();
+    }
+
     // Decodes your encoded data to tree.
-    public TreeNode deserialize(String data){
-        String []arr=data.split(",");
-        return helper2(arr);
-    }
-    TreeNode helper2(String []arr){
-        if(arr[i].equals("n")){
-            i++;
+    int i=0;
+    TreeNode dDFS(String s){
+        if(i>=s.length()) return null;
+        if(s.charAt(i)=='n'){
+            i+=2;
             return null;
         }
-        TreeNode node=new TreeNode(Integer.parseInt(arr[i++]));
-        node.left=helper2(arr);
-        node.right=helper2(arr);
-        return node;
+        int start=i;
+        while(i<s.length() && s.charAt(i)!=',') i++;
+        int val=Integer.parseInt(s.substring(start,i));
+        i++;
+        TreeNode root=new TreeNode(val);
+        root.left=dDFS(s);
+        root.right=dDFS(s);
+        return root;
+    }
+    public TreeNode deserialize(String data) {
+        return dDFS(data);
     }
 }
 

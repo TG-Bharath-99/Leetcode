@@ -1,18 +1,22 @@
 class Solution{
     public List<List<Integer>> generate(int numRows){
-        List<List<Integer>>triangle=new ArrayList<>();
-        for(int i=0;i<numRows;i++){
-            List<Integer>row=new ArrayList<>();
-            for(int j=0;j<=i;j++){
-                if(j==0 || j==i){
-                    row.add(1);
+        List<List<Integer>>ans=new ArrayList<>();
+        List<Integer>temp=new ArrayList<>();
+        temp.add(1);
+        ans.add(new ArrayList<>(temp));
+        for(int i=2;i<=numRows;i++){
+            temp=new ArrayList<>();
+            List<Integer>l=ans.get(ans.size()-1);
+            for(int j=0;j<i;j++){
+                if(j==0 || j==i-1){
+                    temp.add(1);
                 }
                 else{
-                    row.add(triangle.get(i-1).get(j-1)+triangle.get(i-1).get(j));
+                    temp.add(l.get(j-1)+l.get(j));
                 }
             }
-            triangle.add(row);
+            ans.add(new ArrayList<>(temp));
         }
-        return triangle;
+        return ans;
     }
 }

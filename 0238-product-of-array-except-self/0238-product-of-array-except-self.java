@@ -5,13 +5,12 @@ class Solution{
         for(int i=1;i<nums.length;i++){
             prefix[i]=prefix[i-1]*nums[i-1];
         }
-        int []suffix=new int[nums.length];
-        suffix[suffix.length-1]=1;
-        for(int i=suffix.length-2;i>=0;i--){
-            suffix[i]=suffix[i+1]*nums[i+1];
-        }
-        for(int i=0;i<nums.length;i++){
-            nums[i]=prefix[i]*suffix[i];
+        int suffix=nums[nums.length-1];
+        nums[nums.length-1]=prefix[nums.length-1];
+        for(int i=nums.length-2;i>=0;i--){
+            int k=nums[i];
+            nums[i]=prefix[i]*suffix;
+            suffix*=k;
         }
         return nums;
     }

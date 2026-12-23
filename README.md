@@ -181,6 +181,7 @@
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/TG-Bharath-99/Leetcode/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 | [2331-evaluate-boolean-binary-tree](https://github.com/TG-Bharath-99/Leetcode/tree/master/2331-evaluate-boolean-binary-tree) |
 | [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/TG-Bharath-99/Leetcode/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
+| [3319-k-th-largest-perfect-subtree-size-in-binary-tree](https://github.com/TG-Bharath-99/Leetcode/tree/master/3319-k-th-largest-perfect-subtree-size-in-binary-tree) |
 ## Binary Tree
 |  |
 | ------- |
@@ -230,6 +231,7 @@
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/TG-Bharath-99/Leetcode/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 | [2331-evaluate-boolean-binary-tree](https://github.com/TG-Bharath-99/Leetcode/tree/master/2331-evaluate-boolean-binary-tree) |
 | [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/TG-Bharath-99/Leetcode/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
+| [3319-k-th-largest-perfect-subtree-size-in-binary-tree](https://github.com/TG-Bharath-99/Leetcode/tree/master/3319-k-th-largest-perfect-subtree-size-in-binary-tree) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -294,6 +296,7 @@
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/TG-Bharath-99/Leetcode/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 | [2331-evaluate-boolean-binary-tree](https://github.com/TG-Bharath-99/Leetcode/tree/master/2331-evaluate-boolean-binary-tree) |
 | [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/TG-Bharath-99/Leetcode/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
+| [3319-k-th-largest-perfect-subtree-size-in-binary-tree](https://github.com/TG-Bharath-99/Leetcode/tree/master/3319-k-th-largest-perfect-subtree-size-in-binary-tree) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/TG-Bharath-99/Leetcode/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Breadth-First Search
 |  |
@@ -595,6 +598,7 @@
 | [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/TG-Bharath-99/Leetcode/tree/master/2144-minimum-cost-of-buying-candies-with-discount) |
 | [2285-maximum-total-importance-of-roads](https://github.com/TG-Bharath-99/Leetcode/tree/master/2285-maximum-total-importance-of-roads) |
 | [2747-count-zero-request-servers](https://github.com/TG-Bharath-99/Leetcode/tree/master/2747-count-zero-request-servers) |
+| [3319-k-th-largest-perfect-subtree-size-in-binary-tree](https://github.com/TG-Bharath-99/Leetcode/tree/master/3319-k-th-largest-perfect-subtree-size-in-binary-tree) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/TG-Bharath-99/Leetcode/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/TG-Bharath-99/Leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Counting

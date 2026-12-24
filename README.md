@@ -14,6 +14,7 @@
 | [0263-ugly-number](https://github.com/TG-Bharath-99/Leetcode/tree/master/0263-ugly-number) |
 | [0268-missing-number](https://github.com/TG-Bharath-99/Leetcode/tree/master/0268-missing-number) |
 | [0279-perfect-squares](https://github.com/TG-Bharath-99/Leetcode/tree/master/0279-perfect-squares) |
+| [0319-bulb-switcher](https://github.com/TG-Bharath-99/Leetcode/tree/master/0319-bulb-switcher) |
 | [0343-integer-break](https://github.com/TG-Bharath-99/Leetcode/tree/master/0343-integer-break) |
 | [0357-count-numbers-with-unique-digits](https://github.com/TG-Bharath-99/Leetcode/tree/master/0357-count-numbers-with-unique-digits) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/TG-Bharath-99/Leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -1096,4 +1097,8 @@
 |  |
 | ------- |
 | [0718-maximum-length-of-repeated-subarray](https://github.com/TG-Bharath-99/Leetcode/tree/master/0718-maximum-length-of-repeated-subarray) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/TG-Bharath-99/Leetcode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->

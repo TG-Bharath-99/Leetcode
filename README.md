@@ -499,6 +499,7 @@
 | [2161-partition-array-according-to-given-pivot](https://github.com/TG-Bharath-99/Leetcode/tree/master/2161-partition-array-according-to-given-pivot) |
 | [2256-minimum-average-difference](https://github.com/TG-Bharath-99/Leetcode/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/TG-Bharath-99/Leetcode/tree/master/2295-replace-elements-in-an-array) |
+| [2304-minimum-path-cost-in-a-grid](https://github.com/TG-Bharath-99/Leetcode/tree/master/2304-minimum-path-cost-in-a-grid) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/TG-Bharath-99/Leetcode/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [2498-frog-jump-ii](https://github.com/TG-Bharath-99/Leetcode/tree/master/2498-frog-jump-ii) |
 | [2747-count-zero-request-servers](https://github.com/TG-Bharath-99/Leetcode/tree/master/2747-count-zero-request-servers) |
@@ -589,6 +590,7 @@
 | [1631-path-with-minimum-effort](https://github.com/TG-Bharath-99/Leetcode/tree/master/1631-path-with-minimum-effort) |
 | [1672-richest-customer-wealth](https://github.com/TG-Bharath-99/Leetcode/tree/master/1672-richest-customer-wealth) |
 | [1992-find-all-groups-of-farmland](https://github.com/TG-Bharath-99/Leetcode/tree/master/1992-find-all-groups-of-farmland) |
+| [2304-minimum-path-cost-in-a-grid](https://github.com/TG-Bharath-99/Leetcode/tree/master/2304-minimum-path-cost-in-a-grid) |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/TG-Bharath-99/Leetcode/tree/master/3286-find-a-safe-walk-through-a-grid) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/TG-Bharath-99/Leetcode/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Sorting
@@ -673,6 +675,7 @@
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/TG-Bharath-99/Leetcode/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/TG-Bharath-99/Leetcode/tree/master/1976-number-of-ways-to-arrive-at-destination) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/TG-Bharath-99/Leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2304-minimum-path-cost-in-a-grid](https://github.com/TG-Bharath-99/Leetcode/tree/master/2304-minimum-path-cost-in-a-grid) |
 | [3693-climbing-stairs-ii](https://github.com/TG-Bharath-99/Leetcode/tree/master/3693-climbing-stairs-ii) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/TG-Bharath-99/Leetcode/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Linked List

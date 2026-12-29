@@ -11,6 +11,7 @@
 | [0069-sqrtx](https://github.com/TG-Bharath-99/Leetcode/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/TG-Bharath-99/Leetcode/tree/master/0070-climbing-stairs) |
 | [0189-rotate-array](https://github.com/TG-Bharath-99/Leetcode/tree/master/0189-rotate-array) |
+| [0258-add-digits](https://github.com/TG-Bharath-99/Leetcode/tree/master/0258-add-digits) |
 | [0263-ugly-number](https://github.com/TG-Bharath-99/Leetcode/tree/master/0263-ugly-number) |
 | [0268-missing-number](https://github.com/TG-Bharath-99/Leetcode/tree/master/0268-missing-number) |
 | [0279-perfect-squares](https://github.com/TG-Bharath-99/Leetcode/tree/master/0279-perfect-squares) |
@@ -95,6 +96,7 @@
 | ------- |
 | [0043-multiply-strings](https://github.com/TG-Bharath-99/Leetcode/tree/master/0043-multiply-strings) |
 | [0067-add-binary](https://github.com/TG-Bharath-99/Leetcode/tree/master/0067-add-binary) |
+| [0258-add-digits](https://github.com/TG-Bharath-99/Leetcode/tree/master/0258-add-digits) |
 | [0844-backspace-string-compare](https://github.com/TG-Bharath-99/Leetcode/tree/master/0844-backspace-string-compare) |
 | [1929-concatenation-of-array](https://github.com/TG-Bharath-99/Leetcode/tree/master/1929-concatenation-of-array) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/TG-Bharath-99/Leetcode/tree/master/2161-partition-array-according-to-given-pivot) |
@@ -1061,6 +1063,7 @@
 ## Number Theory
 |  |
 | ------- |
+| [0258-add-digits](https://github.com/TG-Bharath-99/Leetcode/tree/master/0258-add-digits) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/TG-Bharath-99/Leetcode/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Combinatorics
 |  |

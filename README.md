@@ -452,6 +452,7 @@
 | [0628-maximum-product-of-three-numbers](https://github.com/TG-Bharath-99/Leetcode/tree/master/0628-maximum-product-of-three-numbers) |
 | [0643-maximum-average-subarray-i](https://github.com/TG-Bharath-99/Leetcode/tree/master/0643-maximum-average-subarray-i) |
 | [0695-max-area-of-island](https://github.com/TG-Bharath-99/Leetcode/tree/master/0695-max-area-of-island) |
+| [0697-degree-of-an-array](https://github.com/TG-Bharath-99/Leetcode/tree/master/0697-degree-of-an-array) |
 | [0704-binary-search](https://github.com/TG-Bharath-99/Leetcode/tree/master/0704-binary-search) |
 | [0713-subarray-product-less-than-k](https://github.com/TG-Bharath-99/Leetcode/tree/master/0713-subarray-product-less-than-k) |
 | [0718-maximum-length-of-repeated-subarray](https://github.com/TG-Bharath-99/Leetcode/tree/master/0718-maximum-length-of-repeated-subarray) |
@@ -549,6 +550,7 @@
 | [0508-most-frequent-subtree-sum](https://github.com/TG-Bharath-99/Leetcode/tree/master/0508-most-frequent-subtree-sum) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/TG-Bharath-99/Leetcode/tree/master/0532-k-diff-pairs-in-an-array) |
 | [0567-permutation-in-string](https://github.com/TG-Bharath-99/Leetcode/tree/master/0567-permutation-in-string) |
+| [0697-degree-of-an-array](https://github.com/TG-Bharath-99/Leetcode/tree/master/0697-degree-of-an-array) |
 | [0817-linked-list-components](https://github.com/TG-Bharath-99/Leetcode/tree/master/0817-linked-list-components) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/TG-Bharath-99/Leetcode/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [0873-length-of-longest-fibonacci-subsequence](https://github.com/TG-Bharath-99/Leetcode/tree/master/0873-length-of-longest-fibonacci-subsequence) |
